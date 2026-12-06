@@ -14,6 +14,10 @@
 
 ## 📂 Избранные проекты
 
+**[Premium Telegram Projects](https://github.com/Ruslanvvv2/Premium-Telegram-Projects)**
+
+Каталог платных проектов, Telegram-ботов, Python-инструментов и решений для автоматизации.
+
 **[Python & Telegram Portfolio](https://github.com/Ruslanvvv2/Python-Telegram-Portfolio)**
 
 Портфолио направлений разработки, демонстрационных материалов и услуг.
@@ -38,7 +42,7 @@
 
 ## 📬 Связь
 
-**Telegram:** [@pluginscardinals](https://t.me/pluginscardinals)
+**Telegram:** [@nyyyyb](https://t.me/nyyyyb)
 
 ---
 
