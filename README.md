@@ -12,11 +12,19 @@
 - 🔌 Плагины и дополнения для FunPay Cardinal
 - 🔗 Интеграции с API и платёжными системами
 
-## 📂 Мои проекты
+## 📂 Избранные проекты
+
+**[Python & Telegram Portfolio](https://github.com/Ruslanvvv2/Python-Telegram-Portfolio)**
+
+Портфолио направлений разработки, демонстрационных материалов и услуг.
+
+**[Awesome Telegram Bots & Tools](https://github.com/Ruslanvvv2/awesome-telegram-bots)**
+
+Каталог Telegram-ботов, Python-библиотек, инструментов разработчика и полезных ресурсов.
 
 **[FunPay Cardinal Plugins](https://github.com/Ruslanvvv2/FunPayCardinal-Plugins)**
 
-Каталог плагинов и дополнений для FunPay Cardinal.
+Независимый каталог плагинов и дополнений для FunPay Cardinal.
 
 **[FunPay Cardinal Guide](https://github.com/Ruslanvvv2/FunPayCardinal-Guide)**
 
@@ -30,7 +38,7 @@
 
 ## 📬 Связь
 
-**Telegram:** https://t.me/pluginscardinals
+**Telegram:** [@pluginscardinals](https://t.me/pluginscardinals)
 
 ---
 
