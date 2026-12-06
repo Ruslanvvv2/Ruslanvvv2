@@ -1,16 +1,37 @@
-## Hi there 👋
+# 👋 Привет! Я Ruslan
 
-<!--
-**Ruslanvvv2/Ruslanvvv2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python-разработка | Telegram-боты | Автоматизация
 
-Here are some ideas to get you started:
+Помогаю превращать идеи в работающие инструменты: Telegram-боты, скрипты, магазины и решения для автоматизации.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Чем занимаюсь
+
+- 🤖 Разработка Telegram-ботов
+- 🛒 Telegram-магазины с каталогом и автоматической выдачей
+- 🐍 Python-скрипты для автоматизации
+- 🔌 Плагины и дополнения для FunPay Cardinal
+- 🔗 Интеграции с API и платёжными системами
+
+## 📂 Мои проекты
+
+**[FunPay Cardinal Plugins](https://github.com/Ruslanvvv2/FunPayCardinal-Plugins)**
+
+Каталог плагинов и дополнений для FunPay Cardinal.
+
+**[FunPay Cardinal Guide](https://github.com/Ruslanvvv2/FunPayCardinal-Guide)**
+
+Независимое руководство по установке, настройке и использованию FunPay Cardinal.
+
+## 💼 Разработка на заказ
+
+Есть идея для бота, скрипта или автоматизации?
+
+Обсудим задачу, необходимые функции, сроки и стоимость.
+
+## 📬 Связь
+
+**Telegram:** https://t.me/pluginscardinals
+
+---
+
+⭐ Открыт к интересным проектам и сотрудничеству.
