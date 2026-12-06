@@ -1,3 +1,5 @@
+![Ruslanvvv2 - Premium Telegram Projects](profile-banner.png)
+
 # 👋 Привет! Я Ruslan
 
 ### Python-разработка | Telegram-боты | Автоматизация
