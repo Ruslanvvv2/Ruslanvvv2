@@ -1,4 +1,4 @@
-![Ruslanvvv2 - Premium Telegram Projects](profile-banner.png)
+![Ruslanvvv2 - Premium Telegram Projects](profile-banner-en.png)
 
 # 👋 Привет! Я Ruslan
 
